@@ -1,0 +1,5 @@
+# Robot Framework execution reports: exclude from language stats
+testes/results_*/** linguist-generated=true
+
+# Count Robot resource files as Robot Framework
+*.resource linguist-language=RobotFramework
